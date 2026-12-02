@@ -4,30 +4,42 @@
 
 Copy, convert and resize videos with the optimal, best quality presets already built in. The app handles the complicated settings for you. If you want to adjust quality or file size, change just one quality value and follow the built-in tips.
 
-## Download v1.3.2
+I’ve used HandBrake for years. I built this app because I wanted to spend less time setting up each batch. I put the choices most people use up front and tuned the less common settings to balance picture quality and encoding speed. For example, when you copy a video to MP4, the app can spot incompatible audio and offer to convert just those tracks to AAC.
 
-[**Download for Windows — portable ZIP**](https://github.com/skv89/Stream-Copy-Remuxer-and-Transcoder/releases/download/v1.3.2/Stream-Copy-Remuxer-and-Transcoder-v1.3.2-Windows-x64.zip)
+## Download v1.3.3
+
+[**Download for Windows — portable ZIP**](https://github.com/skv89/Stream-Copy-Remuxer-and-Transcoder/releases/download/v1.3.3/Stream-Copy-Remuxer-and-Transcoder-v1.3.3-Windows-x64.zip)
 
 Extract the ZIP into a writable folder, then open **Stream Copy Remuxer and Transcoder.exe**. Python is included; no separate Python installation is needed.
 
-![Light mode with more room for the file table](screenshots/main-light-v1.3.2.png)
+![File queue and output settings in light mode](screenshots/main-light-v1.3.3.png)
 
-## What's new in v1.3.2
+<details>
+<summary>View in dark mode</summary>
 
-- **Remembered light or dark mode.** Use the button beside Minimize, or press Ctrl+Shift+D.
-- **More room for files.** The queue has one additional row and the Details log is more compact.
-- **Settings grouped together.** Software effort sits beside the other output choices when applicable.
-- **A compact footer.** The FFmpeg button and status share one line; hover to see the full status.
-- **Portable preferences.** Settings, logs, cache and temporary runtime files stay in the app folder.
+![File queue and output settings in dark mode](screenshots/main-dark-v1.3.3.png)
 
-![Dark mode with the same controls and layout](screenshots/main-dark-v1.3.2.png)
+</details>
+
+## What's new in v1.3.3
+
+- Use FFmpeg 9.1 and matching FFprobe. The built-in installer offers the current Full build for Windows.
+- Keep the original WMV3 video when you choose **Stream copy** and **MP4**. Use a player or editor that supports WMV3 in MP4.
+- Select **Convert incompatible audio to AAC** when the app detects audio such as WMA. Compatible tracks are copied. Leave the box unchecked in MKV to keep the original WMA.
+- See each selected file’s output format in the **Container** selector. Selecting files with different output containers shows **Mixed**.
+- Preserve explicit limited- or full-range labels when copying FFV1 into MP4.
+- Switch between light and dark with the button beside Minimize. Your choice is saved, and the button follows the window between displays.
+- Keep output folders free of per-video JSON reports. Use **Clear log** in Details to clear the displayed messages. Use its arrow to open the app’s logs folder or clear saved diagnostics.
+- Start adding files while encoder checks run in the background.
+
+![MP4 selected with the option to convert incompatible audio](screenshots/mp4-audio-v1.3.3.png)
 
 ## Get started
 
 1. The app checks its FFmpeg subfolders, then FFmpeg/FFprobe copied beside the EXE, then your system PATH. It requires **FFmpeg 9 or newer and a matching FFprobe**. If none qualifies, accept the download offer; tools go into `ffmpeg\<version>\bin`. Downloads need internet access.
 2. **Add your videos** by dragging them into the app.
 3. **Choose an output**, quality and optional size. Hover over choices for guidance.
-4. **Click Start batch.** Right-click a completed file to open its output folder.
+4. **Click Start batch.** Select a completed file and choose **Show output**, or right-click it and choose **Open output folder**, to highlight the finished video in Explorer.
 
 ## What you can do
 
@@ -55,14 +67,14 @@ The app is not digitally signed, so Windows may show a security warning.
 <details>
 <summary>Download verification</summary>
 
-Version: **1.3.2**  
-EXE size: **19,934,381 bytes**  
-SHA-256:
+Version: **1.3.3**  
+EXE size: **19,812,783 bytes**  
+EXE SHA-256:
 
 ```text
-2876399AF85478C52374ED9A6081678605994C22B0516D223B81DEAA4906D2D7
+8c9522f1e987dfdf83cd47ddaf5c20b71b411e58b105d0af97e897f8ff7c9891
 ```
 
 </details>
 
-[Release notes](https://github.com/skv89/Stream-Copy-Remuxer-and-Transcoder/releases/tag/v1.3.2) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Release notes](https://github.com/skv89/Stream-Copy-Remuxer-and-Transcoder/releases/tag/v1.3.3) · [Third-party notices](THIRD_PARTY_NOTICES.md)
